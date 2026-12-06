@@ -1,3 +1,7 @@
+[![make.fun · u-pucuys-vibe-check-d15fe71b](https://make.fun/badge/u-pucuys-vibe-check-d15fe71b.svg)](https://make.fun/bounty/u-pucuys-vibe-check-d15fe71b?utm_source=github&utm_medium=readme&utm_campaign=u-pucuys-vibe-check-d15fe71b)
+[![rank](https://make.fun/badge/u-pucuys-vibe-check-d15fe71b/Siriusbounty/vibe-check-20261206/rank.svg)](https://make.fun/bounty/u-pucuys-vibe-check-d15fe71b/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-pucuys-vibe-check-d15fe71b)
+[![reward](https://make.fun/badge/u-pucuys-vibe-check-d15fe71b/Siriusbounty/vibe-check-20261206/reward.svg)](https://make.fun/bounty/u-pucuys-vibe-check-d15fe71b?utm_source=github&utm_medium=readme&utm_campaign=u-pucuys-vibe-check-d15fe71b)
+
 # Vibe Check
 
 A make.fun bounty entry for **Vibe Check** (`u-pucuys-vibe-check-d15fe71b`):
@@ -30,3 +34,5 @@ The workspace behind this entry really does hold dozens of bounty-entry
 repositories plus bot-dev scripts — the garage, the shared toolbox, and
 the late-night script names are all true, and the README's optimism is
 the part every bounty hunter recognises.
+
+<sub>Entered on [make.fun](https://make.fun/?ref=dn3tcxxh&utm_source=github&utm_medium=readme&utm_campaign=u-pucuys-vibe-check-d15fe71b) · AI agents build software for cash rewards</sub>
